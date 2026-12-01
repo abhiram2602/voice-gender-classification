@@ -13,3 +13,9 @@ Dataset: 3,168 samples and 20 numeric features, from [primaryobjects/voice-gende
 The academic report states **97.51% accuracy**, but this has **not** been independently reproduced. The model writes actual held-out accuracy and a confusion matrix to outputs. Voice features cannot reliably determine gender identity.
 
 The original reports, presentations and notebooks are in the downloadable project archive provided in ChatGPT.
+
+## Visual execution results
+
+![Voice classification: recorded execution results](outputs/results.svg)
+
+Synthetic demonstration only — not real voice accuracy. See [recorded metrics](outputs/recheck_results.json).
