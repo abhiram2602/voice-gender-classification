@@ -1,0 +1,7 @@
+{
+  "scope": "Local archive pipeline rerun; synthetic data only",
+  "accuracy": 0.775,
+  "test_samples": 200,
+  "real_dataset_download": "blocked by DNS in execution environment",
+  "reported_accuracy_reproduced": false
+}
